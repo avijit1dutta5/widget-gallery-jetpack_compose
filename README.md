@@ -30,22 +30,18 @@ layering, MVVM presentation, hand-rolled DI, runtime theming and runtime
 localisation - written the way a real product would be written, not the
 way a tutorial is.
 
-> **Related:** this module is the native-Android half of a two-stack
-> build. The same product also ships as a Flutter app in the repository
-> root - same architecture, same catalogue, same design language. See the
-> [root README](../README.md).
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/home.png" width="200"><br><sub>Gallery home</sub></td>
+    <td align="center"><img src="docs/screenshots/detail.png" width="200"><br><sub>Widget + source</sub></td>
+    <td align="center"><img src="docs/screenshots/settings.png" width="200"><br><sub>Language &amp; color</sub></td>
+    <td align="center"><img src="docs/screenshots/themes.png" width="200"><br><sub>Dark mode &amp; flavors</sub></td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="../docs/screenshots/home.png" width="200">
-  <img src="../docs/screenshots/detail.png" width="200">
-  <img src="../docs/screenshots/settings.png" width="200">
-  <img src="../docs/screenshots/themes.png" width="200">
-</p>
-
-<p align="center">
-  <sub>Gallery home · component + source · appearance sheet · dark mode & flavors</sub><br>
-  <sub><i>Frames above were captured from the Flutter twin; the Compose build renders the same
-  screens. To capture native frames: <code>adb exec-out screencap -p &gt; home.png</code></i></sub>
+  <img src="docs/demo/walkthrough.gif" width="240"><br>
+  <sub>Scroll → open a widget → copy its source</sub>
 </p>
 
 ---
