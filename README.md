@@ -23,7 +23,7 @@ Every new Android project pays the same tax: rebuilding buttons, cards,
 inputs, dialogs, empty states and loaders from scratch. **Widget Gallery**
 removes that tax. It is a single, dependency-free Compose app that
 catalogues **45 reusable components across 10 categories** - each one
-rendered live, documented, and copy-pasteable in one tap.
+rendered live, documented, and copy-pasteable in one tap..
 
 It is also a deliberate architecture reference: strict Clean Architecture
 layering, MVVM presentation, hand-rolled DI, runtime theming and runtime
